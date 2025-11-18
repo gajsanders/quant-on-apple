@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apple-quant-tools"
+version = "0.1.0"
+description = "High-performance quant utilities optimized for Apple Silicon"
+authors = [{name="George Sanders"}]
+requires-python = ">=3.11"
+dependencies = [
+"numpy",
+"scipy",
+"numba",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,19 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+build:
+runs-on: macos-latest
+steps:
+- uses: actions/checkout@v4
+- name: Set up Python
+uses: actions/setup-python@v4
+with:
+python-version: "3.11"
+- name: Install tools
+run: |
+pip install -U pip
+pip install numpy scipy numba pytest
+- name: Run tests
+run: pytest -q
