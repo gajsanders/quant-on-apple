@@ -1,10 +1,3 @@
-Here is a **clean, production-ready README.md** for your repo.
-It’s written to impress *engineers, quants, and Apple-Silicon nerds*.
-
-Copy/paste directly into **README.md**.
-
----
-
 # **Quant on Apple — High-Performance Finance on M-Series Silicon**
 
 **Quant on Apple** is a high-performance finance/quantitative computing monorepo designed to push modern Apple Silicon (M-series CPUs + GPUs + Neural Engine) to its limits.
